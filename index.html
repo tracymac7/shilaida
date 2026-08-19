@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="是来哒 —— 新一代 AI 科技软件，让智能触手可及" />
+  <title>是来哒 SHILAIDA · AI 科技软件</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+  <!-- 背景装饰 -->
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- 导航栏 -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">是</span>
+        <span class="logo-text">是来哒<span class="logo-en">SHILAIDA</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">首页</a>
+        <a href="#about" class="nav-link">关于我们</a>
+        <a href="#features" class="nav-link">核心功能</a>
+        <a href="#scenes" class="nav-link">应用场景</a>
+        <a href="#contact" class="nav-link">联系我们</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm">免费体验</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- 首屏 -->
+  <section class="hero" id="home">
+    <canvas id="particles" class="hero-canvas" aria-hidden="true"></canvas>
+    <div class="container hero-inner">
+      <div class="hero-badge reveal">
+        <span class="dot"></span> 全新 AI 科技软件 · 正式发布
+      </div>
+      <h1 class="hero-title reveal">
+        是来哒
+        <span class="hero-title-sub">AI 已来，<span class="grad-text">是来哒</span></span>
+      </h1>
+      <p class="hero-desc reveal">
+        新一代人工智能科技软件，将最前沿的 AI 能力转化为每个人都能轻松驾驭的生产力工具。
+        对话、创作、分析、自动化 —— 一个伙伴，全部搞定。
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#contact" class="btn btn-primary btn-lg">立即体验 →</a>
+        <a href="#features" class="btn btn-ghost btn-lg">了解功能</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat" data-target="99.9" data-suffix="%"><span class="stat-num">0</span><span class="stat-label">服务可用性</span></div>
+        <div class="stat" data-target="10" data-suffix="亿+"><span class="stat-num">0</span><span class="stat-label">日均调用量</span></div>
+        <div class="stat" data-target="200" data-suffix="+"><span class="stat-num">0</span><span class="stat-label">生态合作伙伴</span></div>
+        <div class="stat" data-target="40" data-suffix="%"><span class="stat-num">0</span><span class="stat-label">平均效率提升</span></div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="向下滚动">
+      <span class="mouse"><span class="wheel"></span></span>
+    </a>
+  </section>
+
+  <!-- 关于我们 -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">关于我们</span>
+        <h2 class="section-title">让智能，<span class="grad-text">触手可及</span></h2>
+        <p class="section-sub">我们相信 AI 不应高高在上，而应像一位贴心的伙伴，随时待命、随时响应。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg></div>
+          <h3>愿景 Vision</h3>
+          <p>让先进的人工智能技术飞入寻常百姓家，成为每个人都能拥有的智慧伙伴。</p>
+        </div>
+        <div class="about-card reveal">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+          <h3>使命 Mission</h3>
+          <p>以极致的产品体验和领先的算法，帮助企业与个人释放生产力、创造更多价值。</p>
+        </div>
+        <div class="about-card reveal">
+          <div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-4.6-7-10a7 7 0 0114 0c0 5.4-7 10-7 10z"/><circle cx="12" cy="11" r="2.5"/></svg></div>
+          <h3>价值观 Value</h3>
+          <p>技术向善、用户第一、持续创新。用责任与匠心，打造值得信赖的 AI 产品。</p>
+        </div>
+      </div>
+      <div class="about-intro reveal">
+        <p>
+          「是来哒」是一款面向未来的 AI 科技软件。我们从底层自研大模型引擎，
+          融合多模态理解、智能决策与自动化能力，为个人、团队与企业提供一站式智能解决方案。
+          无论是日常办公、内容创作，还是复杂的数据分析与业务流程自动化，
+          是来哒都能以自然、高效的方式，助你轻松应对每一个挑战。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 核心功能 -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">核心功能</span>
+        <h2 class="section-title">一个平台，<span class="grad-text">无限可能</span></h2>
+        <p class="section-sub">六大核心能力，覆盖从对话到自动化的完整 AI 工作流。</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-icon">💬</div>
+          <h3>智能对话引擎</h3>
+          <p>自然语言交互，秒懂你的需求。支持多轮上下文理解，像真人一样流畅沟通。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">🖼️</div>
+          <h3>多模态理解</h3>
+          <p>文字、图像、语音、视频全面感知，让 AI 真正“看懂”和“听懂”这个世界。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">⚙️</div>
+          <h3>自动化工作流</h3>
+          <p>拖拽式编排，让重复劳动一键完成。流程自动化，把时间还给创造。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">📊</div>
+          <h3>数据分析洞察</h3>
+          <p>从海量数据中自动发现规律与价值，让每一个决策都有据可依。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">🔒</div>
+          <h3>私有化部署</h3>
+          <p>支持本地化与私有云部署，数据安全尽在掌控，满足企业级合规要求。</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="feature-icon">🔌</div>
+          <h3>开放 API 平台</h3>
+          <p>灵活的开放接口，轻松集成到现有业务系统，快速赋能千行百业。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 应用场景 -->
+  <section class="section scenes" id="scenes">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="section-tag">应用场景</span>
+        <h2 class="section-title">深入行业，<span class="grad-text">落地生根</span></h2>
+        <p class="section-sub">是来哒已广泛服务于多个领域，成为千行百业的智能底座。</p>
+      </div>
+      <div class="scenes-grid">
+        <div class="scene-card reveal"><span class="scene-icon">🎧</span><h3>智能客服</h3><p>7×24 小时在线应答，提升客户满意度。</p></div>
+        <div class="scene-card reveal"><span class="scene-icon">✍️</span><h3>内容创作</h3><p>一键生成文案、脚本与创意素材。</p></div>
+        <div class="scene-card reveal"><span class="scene-icon">📈</span><h3>数据分析</h3><p>自动报表与洞察，让数据开口说话。</p></div>
+        <div class="scene-card reveal"><span class="scene-icon">🎓</span><h3>教育培训</h3><p>个性化学习路径，因材施教更高效。</p></div>
+        <div class="scene-card reveal"><span class="scene-icon">💻</span><h3>软件开发</h3><p>代码生成与审查，加速产品迭代。</p></div>
+        <div class="scene-card reveal"><span class="scene-icon">🏥</span><h3>医疗健康</h3><p>辅助诊断与健康管理，守护每一份健康。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系我们 -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact-box reveal">
+        <div class="contact-info">
+          <span class="section-tag">联系我们</span>
+          <h2 class="section-title">准备好，<span class="grad-text">一起出发了吗？</span></h2>
+          <p class="contact-desc">
+            无论你是个人用户还是企业团队，是来哒都为你准备了专属的智能解决方案。
+            现在就联系我们，开启你的 AI 之旅。
+          </p>
+          <div class="contact-list">
+            <div class="contact-item"><span class="c-icon">📧</span><span>邮箱：hello@shilaida.ai</span></div>
+            <div class="contact-item"><span class="c-icon">📞</span><span>电话：400-000-0000</span></div>
+            <div class="contact-item"><span class="c-icon">📍</span><span>地址：中国 · 智能科技产业园</span></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="您的称呼" required />
+            <input type="text" name="company" placeholder="公司 / 团队（选填）" />
+          </div>
+          <input type="email" name="email" placeholder="您的邮箱" required />
+          <textarea name="message" rows="4" placeholder="告诉我们您的需求…" required></textarea>
+          <button type="submit" class="btn btn-primary btn-block">提交咨询 →</button>
+          <p class="form-tip" id="formTip"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-mark">是</span>
+          <span class="logo-text">是来哒<span class="logo-en">SHILAIDA</span></span>
+        </a>
+        <p>AI 已来，是来哒。让智能触手可及。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">关于我们</a>
+        <a href="#features">核心功能</a>
+        <a href="#scenes">应用场景</a>
+        <a href="#contact">联系我们</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 是来哒 SHILAIDA · 保留所有权利</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
